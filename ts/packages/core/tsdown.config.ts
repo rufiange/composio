@@ -8,6 +8,7 @@ export default defineConfig({
   minify: false,
   outDir: 'dist',
   tsconfig: './tsconfig.build.json',
+  platform: 'neutral',
   onSuccess() {
     console.info('🙏 Build succeeded!');
   },
