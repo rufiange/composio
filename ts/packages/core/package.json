@@ -31,7 +31,7 @@
   ],
   "scripts": {
     "clean": "git clean -xdf node_modules",
-    "build": "tsdown",
+    "build": "tsdown && node scripts/patch-workers-compat.mjs",
     "test": "vitest run",
     "typecheck": "tsc --noEmit --skipLibCheck && tsc --noEmit --skipLibCheck -p tsconfig.type-tests.json"
   },
